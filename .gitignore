@@ -1,0 +1,44 @@
+# Visual Studio
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.exe
+*.dll
+*.ilk
+*.lib
+*.pdb
+*.exp
+*.iobj
+*.ipdb
+*.pgc
+*.pgd
+
+# Visual Studio cache/options
+.vs/
+
+# C++ compiler generated
+*.db
+*.opendb
+*.idb
+*.pch
+*.obj
+*.res
+*.sbr
+*.bsc
+*.aps
+
+# Other
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
